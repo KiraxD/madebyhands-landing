@@ -304,6 +304,13 @@ img{user-select:none}
   .mbh-rail{height:168px}
   .mbh-tile{flex:1 0 150px;width:auto;aspect-ratio:auto}
 }
+
+/* v15: tile hover pop + glow (desktop pointer only; room inside rail so nothing is clipped) */
+@media (min-width:1024px){
+.mbh-rail{box-sizing:content-box;padding:28px 20px 28px;margin:-28px -20px -28px;scroll-padding-left:20px}
+.mbh-tile{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease;will-change:transform}
+.mbh-tile:hover,.mbh-tile:focus-visible{transform:translateY(-6px) scale(1.06);z-index:2;box-shadow:0 12px 22px -10px #442c1459,0 0 0 1px #f4a9b8cc,0 0 16px 4px #f4a9b8b3,0 0 26px 8px #f4a9b866}
+}
 </style>
 </head>
 <body>
